@@ -566,17 +566,18 @@ let en_1990_f = [
 		{
 			pack : EN_1990_F_PACK_1,
 			group : 'Whitney Houston',
-			song : "I'm Your Baby Tonight"
+			song : "I'm Your Baby Tonight (1990)"
 		},
 		{
 			pack : EN_1990_F_PACK_1,
 			group : 'Whitney Houston',
-			song : "I Have Nothing"
+			song : "I Have Nothing (1993)"
 		},
 		{
 			pack : EN_1990_F_PACK_1,
 			group : 'Whitney Houston',
-			song : "All The Man That I Need"
+			song : "All The Man That I Need (1990)",
+			ignore : true
 		},
 		{
 			pack : EN_1990_F_PACK_1,
@@ -816,6 +817,11 @@ let en_1990_f = [
 			pack : EN_1990_F_PACK_3,
 			group : 'Billie Myers',
 			song : "Kiss the Rain (1997)"
+		},
+		{
+			pack : EN_1990_F_PACK_1,
+			group : 'Whitney Houston',
+			song : "Exhale (Shoop Shoop) (1995)"
 		}
 ];
 
